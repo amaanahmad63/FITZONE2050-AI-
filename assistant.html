@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c0a">
+  <meta name="description" content="Chat with FITZONE AI about general fitness and movement questions.">
+  <title>FITZONE AI Assistant — FITZONE 2050</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="assistant.css">
+</head>
+<body class="assistant-page">
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="FITZONE 2050 home"><span class="brand-mark">F</span><span>FITZONE<span class="brand-year">2050</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="pages/bmi.html">BMI calculator</a><a href="pages/workout.html">Workouts</a><a href="pages/diet.html">Nutrition</a><a href="pages/contact.html">Contact</a><a class="active" href="assistant.html" aria-current="page">AI Assistant</a>
+    </nav>
+    <a class="button button-small button-outline header-cta" href="pages/workout.html">Explore workouts <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="assistant-main">
+    <section class="assistant-intro" aria-labelledby="assistant-title">
+      <p class="eyebrow"><span class="live-dot"></span> FITZONE AI · CHAT ASSISTANT</p>
+      <h1 id="assistant-title">Your next question.<br><span>A clearer way forward.</span></h1>
+      <p>Ask a general question about movement, workout basics or balanced habits. Replies are requested from the chat service, not generated from preset answers. This assistant is not a substitute for professional medical advice.</p>
+    </section>
+
+    <section class="assistant-chat-card" aria-label="FITZONE AI chat">
+      <header class="assistant-chat-header">
+        <div class="assistant-identity">
+          <span class="assistant-avatar" aria-hidden="true">F</span>
+          <div><strong>FITZONE AI</strong><small>General fitness conversation</small></div>
+        </div>
+        <span class="assistant-api-note">POST /api/chat</span>
+      </header>
+
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions text" tabindex="0">
+        <article class="chat-message chat-message-assistant">
+          <span class="chat-bubble-avatar" aria-hidden="true">F</span>
+          <div class="chat-bubble">
+            <span class="chat-speaker">FITZONE AI · WELCOME</span>
+            <p>Welcome to FITZONE AI. What would you like to know about fitness or movement today?</p>
+          </div>
+        </article>
+      </div>
+
+      <form class="chat-composer" id="chat-form">
+        <label class="sr-only" for="chat-input">Message to FITZONE AI</label>
+        <textarea id="chat-input" name="message" rows="3" placeholder="Ask FITZONE AI anything about fitness..." autocomplete="off" required></textarea>
+        <div class="chat-composer-footer">
+          <p class="chat-key-hint" id="chat-key-hint">Enter to send <span>·</span> Shift+Enter for a new line</p>
+          <button class="button button-primary chat-send" id="chat-send" type="submit"><span>Send</span><span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="chat-error" id="chat-error" role="alert" hidden></p>
+      </form>
+    </section>
+    <p class="assistant-disclaimer">FITZONE AI provides general information only. Stop if an activity causes pain and consult a qualified professional for personal health guidance.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">F</span><span>FITZONE<span class="brand-year">2050</span></span></a><p>Move well. Feel good. Keep evolving.</p></div>
+      <div class="footer-links"><strong>EXPLORE</strong><a href="pages/bmi.html">BMI calculator</a><a href="pages/workout.html">Workout plans</a><a href="pages/diet.html">Nutrition ideas</a></div>
+      <div class="footer-links"><strong>CONNECT</strong><a href="pages/contact.html">Contact us</a><a href="pages/contact.html#faq">FAQs</a><a href="index.html">FITZONE home</a></div>
+      <div class="footer-note"><span class="live-dot"></span> BUILT FOR EVERY BODY<p>Educational demo content. Not medical advice.</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-year>2050</span> FITZONE 2050 · COLLEGE PROJECT DEMO</span><span>Designed for your next chapter <span class="green">✳</span></span></div>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="assistant.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080c0a"><meta name="description" content="Browse beginner, intermediate and advanced workout ideas from FITZONE 2050."><title>Workout plans — FITZONE 2050</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../css/style.css"></head>
+<body><header class="site-header"><a class="brand" href="../index.html" aria-label="FITZONE 2050 home"><span class="brand-mark">F</span><span>FITZONE<span class="brand-year">2050</span></span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button><nav class="site-nav" id="primary-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="bmi.html">BMI calculator</a><a class="active" href="workout.html">Workouts</a><a href="diet.html">Nutrition</a><a href="contact.html">Contact</a></nav><a class="button button-small button-outline header-cta" href="bmi.html">Wellness tools <span>↗</span></a></header>
+<main><section class="page-hero container"><p class="eyebrow"><span class="live-dot"></span> MOVEMENT LIBRARY · DEMO PLANS</p><h1>Move in your<br><span>own direction.</span></h1><p>Find an idea for today, choose a pace that feels right, and make it your own.</p></section>
+<section class="container section workout-section"><div class="controls-row"><div class="filter-group" role="group" aria-label="Filter workouts by difficulty"><button class="filter-chip active" type="button" data-difficulty="all" aria-pressed="true">All levels</button><button class="filter-chip" type="button" data-difficulty="beginner" aria-pressed="false">Beginner</button><button class="filter-chip" type="button" data-difficulty="intermediate" aria-pressed="false">Intermediate</button><button class="filter-chip" type="button" data-difficulty="advanced" aria-pressed="false">Advanced</button></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="workout-search" type="search" placeholder="Search workouts..." aria-label="Search workouts"></label></div><p class="filter-status" id="workout-status" aria-live="polite"></p>
+<div class="plan-grid" id="workout-grid">
+<article class="plan-card" data-level="beginner" data-search="full body strength foundation dumbbell squat glute bridge wall push-up march"><div class="plan-card-top"><span class="tag">STRENGTH</span><span class="plan-time">25 MIN</span></div><div class="plan-symbol">↗</div><h2>Full-body foundations</h2><p>Try chair squats, glute bridges, wall push-ups and marching in place at a steady pace.</p><div class="plan-meta"><span>● Beginner</span><span>4 movements</span></div><button class="button button-card start-workout" type="button" data-workout="foundations">Start this session <span>→</span></button></article>
+<article class="plan-card" data-level="beginner" data-search="mobility flow stretch recovery flexibility cat cow hip hinge shoulder circles calf"><div class="plan-card-top"><span class="tag">MOBILITY</span><span class="plan-time">20 MIN</span></div><div class="plan-symbol">⌁</div><h2>Everyday mobility flow</h2><p>Explore cat-cow, hip hinges, shoulder circles and gentle calf stretches without forcing range.</p><div class="plan-meta"><span>● Beginner</span><span>5 movements</span></div><button class="button button-card start-workout" type="button" data-workout="mobility">Start this session <span>→</span></button></article>
+<article class="plan-card" data-level="intermediate" data-search="upper body strength push pull dumbbells incline push-up row press curl triceps"><div class="plan-card-top"><span class="tag">STRENGTH</span><span class="plan-time">35 MIN</span></div><div class="plan-symbol">✳</div><h2>Upper-body circuit</h2><p>Cycle through incline push-ups, bent-over rows, shoulder presses and arm variations.</p><div class="plan-meta"><span>● Intermediate</span><span>5 movements</span></div><button class="button button-card start-workout" type="button" data-workout="upper-body">Start this session <span>→</span></button></article>
+<article class="plan-card" data-level="intermediate" data-search="cardio intervals conditioning endurance low impact brisk walk step ups recovery"><div class="plan-card-top"><span class="tag">CARDIO</span><span class="plan-time">30 MIN</span></div><div class="plan-symbol">⌁</div><h2>Cardio intervals</h2><p>Alternate brisk walking or low step-ups with recovery periods at a pace you can manage.</p><div class="plan-meta"><span>● Intermediate</span><span>6 rounds</span></div><button class="button button-card start-workout" type="button" data-workout="cardio">Start this session <span>→</span></button></article>
+<article class="plan-card" data-level="advanced" data-search="lower body strength power squat lunge deadlift hinge calf raise glute"><div class="plan-card-top"><span class="tag">STRENGTH</span><span class="plan-time">40 MIN</span></div><div class="plan-symbol">↗</div><h2>Lower-body power</h2><p>A challenging circuit of squats, hip hinges, reverse lunges, calf raises and glute bridges.</p><div class="plan-meta"><span>● Advanced</span><span>5 movements</span></div><button class="button button-card start-workout" type="button" data-workout="lower-body">Start this session <span>→</span></button></article>
+<article class="plan-card" data-level="advanced" data-search="core stability plank control strength dead bug bird dog side plank hollow hold"><div class="plan-card-top"><span class="tag">CORE</span><span class="plan-time">30 MIN</span></div><div class="plan-symbol">✳</div><h2>Core control</h2><p>Practice dead bugs, bird dogs, side planks and controlled breathing with steady form.</p><div class="plan-meta"><span>● Advanced</span><span>4 movements</span></div><button class="button button-card start-workout" type="button" data-workout="core">Start this session <span>→</span></button></article>
+</div><div class="empty-state" id="workout-empty" hidden>No workouts match that search. Try another word or level.</div>
+ </section>
+<section class="workout-player" id="workout-player" role="dialog" aria-modal="true" aria-labelledby="player-title" aria-describedby="player-description" hidden>
+  <div class="workout-player-backdrop" data-player-close></div>
+  <div class="workout-player-dialog" tabindex="-1">
+    <header class="player-header">
+      <div class="brand" aria-hidden="true"><span class="brand-mark">F</span><span>FITZONE<span class="brand-year">2050</span></span></div>
+      <span class="player-live"><span class="live-dot"></span> SESSION MODE</span>
+      <button class="player-close" id="player-close" type="button" aria-label="Close workout session" data-player-close>×</button>
+    </header>
+    <div class="player-session" id="player-session">
+      <div class="player-title-row"><div><p class="eyebrow">YOUR MOVEMENT PLAN</p><h2 id="player-title"></h2><p class="player-description" id="player-description"></p></div><span class="player-level" id="player-level"></span></div>
+      <div class="player-progress">
+        <div><span id="player-step-label">EXERCISE 1 OF 4</span><span id="player-progress-label">0 / 4 COMPLETED</span></div>
+        <div class="player-progress-track" id="player-progress" role="progressbar" aria-label="Workout progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="player-progress-fill"></span></div>
+      </div>
+      <div class="player-layout">
+        <section class="player-exercise">
+          <div class="player-mode"><span class="live-dot"></span><span id="player-mode-label" aria-live="polite">READY WHEN YOU ARE</span></div>
+          <p class="eyebrow" id="player-exercise-index">MOVEMENT 01</p>
+          <h3 id="player-exercise-name" aria-live="polite"></h3>
+          <div class="exercise-visual player-visual" id="player-illustration"></div>
+          <p class="player-instructions" id="player-instructions"></p>
+          <div class="player-clock"><span id="player-clock-label">RECOMMENDED TIME</span><strong id="player-timer">03:00</strong><small id="player-duration"></small></div>
+          <p class="player-completed-count" id="player-completed-count" aria-live="polite">0 exercises completed</p>
+          <button class="player-mark-exercise" id="player-mark-exercise" type="button">Mark exercise completed <span>✓</span></button>
+          <div class="player-controls">
+            <button class="button button-ghost" id="player-previous" type="button">← Previous</button>
+            <button class="button button-primary" id="player-start" type="button">Start <span>▶</span></button>
+            <button class="button button-primary" id="player-pause" type="button" hidden>Pause <span>Ⅱ</span></button>
+            <button class="button button-primary" id="player-resume" type="button" hidden>Resume <span>▶</span></button>
+            <button class="button button-ghost" id="player-next" type="button">Next exercise <span>→</span></button>
+          </div>
+          <button class="player-complete" id="player-complete" type="button">Complete workout <span>✓</span></button>
+          <p class="player-complete-hint" id="player-complete-hint">Mark every exercise complete to finish and save this workout.</p>
+          <p class="player-safety">Move at a comfortable pace. Pause or stop if you feel pain or unwell.</p>
+        </section>
+        <aside class="player-moves"><p class="eyebrow">SESSION MOVES · SELECT FOR GUIDANCE</p><ol id="player-move-list"></ol><div class="player-rest-note"><span>◷</span><span><strong>REST BETWEEN MOVES</strong><small id="player-rest-duration">20 seconds</small></span></div></aside>
+      </div>
+    </div>
+    <section class="player-completion" id="player-completion" aria-live="polite" hidden>
+      <span class="completion-mark">✓</span><p class="eyebrow">SESSION WRAPPED</p><h2 id="player-completion-title">That was <span>solid work.</span></h2><p id="player-completion-message"></p><button class="button button-primary" id="player-finish" type="button">Back to workout plans <span>↗</span></button>
+    </section>
+    <section class="exercise-detail-panel" id="exercise-detail-panel" aria-labelledby="exercise-detail-title" aria-describedby="exercise-detail-summary" hidden>
+      <header class="exercise-detail-header"><button class="button button-ghost" id="exercise-detail-back" type="button">← Back to session</button><span class="player-live"><span class="live-dot"></span> EXERCISE GUIDE</span></header>
+      <div class="exercise-detail-body">
+        <div class="exercise-visual exercise-detail-visual" id="exercise-detail-illustration"></div>
+        <div class="exercise-detail-heading"><div><p class="eyebrow" id="exercise-detail-category">MOVEMENT GUIDE</p><h2 id="exercise-detail-title" tabindex="-1"></h2><p id="exercise-detail-summary"></p></div><span class="player-level" id="exercise-detail-level"></span></div>
+        <div class="exercise-detail-facts"><div><small>RECOMMENDED</small><strong id="exercise-detail-duration"></strong></div><div><small>REST INTERVAL</small><strong id="exercise-detail-rest"></strong></div></div>
+        <div class="exercise-guide-grid">
+          <article><h3>Starting position</h3><p id="exercise-starting"></p></article>
+          <article><h3>Posture cues</h3><p id="exercise-posture"></p></article>
+          <article class="exercise-guide-steps"><h3>Step by step</h3><ol id="exercise-detail-steps"></ol></article>
+          <article><h3>Breathing</h3><p id="exercise-breathing"></p></article>
+          <article><h3>Common mistakes</h3><p id="exercise-mistakes"></p></article>
+          <article><h3>Beginner modification</h3><p id="exercise-modification"></p></article>
+        </div>
+        <div class="exercise-detail-actions"><button class="button button-ghost" id="exercise-detail-previous" type="button">← Previous exercise</button><button class="button button-primary" id="exercise-detail-mark" type="button">Mark exercise completed <span>✓</span></button><button class="button button-ghost" id="exercise-detail-next" type="button">Next exercise →</button></div>
+        <p class="exercise-detail-feedback" id="exercise-detail-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+</section>
+<section class="journey-band" id="my-fitness-journey"><div class="container">
+  <div class="journey-heading"><div><p class="eyebrow">MY FITNESS JOURNEY</p><h2>Build a rhythm that <span>works for you.</span></h2><p>Scheduled movement and recovery, without streak pressure. Rest and recovery days are not missed workouts.</p></div><button class="button button-ghost journey-reset" id="reset-progress" type="button">Reset progress</button></div>
+  <div class="journey-overview">
+    <div class="journey-week-progress"><div class="journey-metric-heading"><div><small>THIS WEEK</small><strong id="week-completion">0%</strong></div><span id="week-completion-label">0 of 5 workout days</span></div><div class="journey-progress-track" id="week-progress" role="progressbar" aria-label="Weekly workout completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="week-progress-fill"></span></div><p>Only completed workout days count toward this percentage; recovery days are excluded.</p></div>
+    <div class="journey-total"><small>COMPLETED WORKOUTS</small><strong id="completed-workout-total">0</strong><span>saved in this browser</span></div>
+    <p class="journey-storage-status" id="journey-status" role="status" aria-live="polite">Progress is stored on this device only.</p>
+  </div>
+  <div class="journey-grid" id="journey-days" aria-label="Seven-day workout schedule"></div>
+  <p class="journey-safety"><strong>Before moving:</strong> Begin with 3–5 minutes of easy walking or marching and gentle joint movement. Afterward, slow down to cool off. Stop if you feel pain, dizziness or unwell, and adapt or skip any movement that does not suit you.</p>
+  <details class="workout-history"><summary>Previous completed workouts <span id="workout-history-count">0</span></summary><ol id="workout-history-list"><li class="history-empty">Complete and save a workout to see it here.</li></ol></details>
+</div></section>
+<p class="container safety-note"><span>ⓘ</span> These general exercise ideas are educational, not individualized training advice. Choose movements that suit your abilities, stop if you feel pain, and consult a qualified professional if you have health concerns.</p></main>
+<footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand" href="../index.html"><span class="brand-mark">F</span><span>FITZONE<span class="brand-year">2050</span></span></a><p>Move well. Feel good. Keep evolving.</p></div><div class="footer-links"><strong>EXPLORE</strong><a href="bmi.html">BMI calculator</a><a href="workout.html">Workout plans</a><a href="diet.html">Nutrition ideas</a></div><div class="footer-links"><strong>CONNECT</strong><a href="contact.html">Contact us</a><a href="contact.html#faq">FAQs</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></div><div class="footer-note"><span class="live-dot"></span> BUILT FOR EVERY BODY<p>Educational demo content. Not medical advice.</p></div></div><div class="container footer-bottom"><span>© <span data-year>2050</span> FITZONE 2050 · COLLEGE PROJECT DEMO</span><span>Designed for your next chapter <span class="green">✳</span></span></div></footer><script src="../js/script.js"></script><script src="../js/workout.js"></script></body></html>
